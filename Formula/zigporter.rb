@@ -3,8 +3,8 @@ class Zigporter < Formula
 
   desc "CLI toolkit for Zigbee device management in Home Assistant"
   homepage "https://github.com/nordstad/zigporter"
-  url "https://files.pythonhosted.org/packages/44/b9/9b6d50583b4deab4b8e9c3a62b3580819c71446cf626959e61e92ec8993e/zigporter-1.5.0.tar.gz"
-  sha256 "9b53cd0d16c66f579e9f5da473ddeb1f84d1307ad7b6a6bbc6719e5ae13125e6"
+  url "https://files.pythonhosted.org/packages/01/fc/a2086d3bfca321a3edfa99f769119a79370ba9eb5108446bf4d76c575207/zigporter-1.6.0.tar.gz"
+  sha256 "bf62e24fefdb52e33f405b2fc8d504a2ad3381ec8118ca26b661c01665c81bc3"
   license "MIT"
 
   depends_on "rust" => :build # required for pydantic-core
